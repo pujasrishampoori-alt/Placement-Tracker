@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Placement Tracker</h1>
+
+        <div class="form-container">
+            <input type="text" id="company" placeholder="Company Name">
+            <input type="text" id="role" placeholder="Role">
+            <input type="date" id="date">
+
+            <select id="status">
+                <option value="Applied">Applied</option>
+                <option value="Online Test">Online Test</option>
+                <option value="Interview">Interview</option>
+                <option value="Selected">Selected</option>
+                <option value="Rejected">Rejected</option>
+            </select>
+
+            <button onclick="addApplication()">Add Application</button>
+        </div>
+
+        <div class="stats">
+            <div class="card">
+                <h3 id="total">0</h3>
+                <p>Total Applications</p>
+            </div>
+
+            <div class="card">
+                <h3 id="selected">0</h3>
+                <p>Selected</p>
+            </div>
+
+            <div class="card">
+                <h3 id="interview">0</h3>
+                <p>Interviews</p>
+            </div>
+        </div>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Company"
+            onkeyup="searchApplication()"
+        >
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Company</th>
+                    <th>Role</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
