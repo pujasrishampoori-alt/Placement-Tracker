@@ -78,6 +78,6 @@ This project helped in understanding:
 
 ## Author
 
-Ruth
+Puja
 
 Computer Science and Engineering Student
